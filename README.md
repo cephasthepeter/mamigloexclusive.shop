@@ -1,6 +1,4 @@
-Here’s a polished version that presents Mamigloexclusive as both a real fashion accessories business and a project you designed. It should work well for a job interviewer or accelerator application.
-
-# Mamigloexclusive
+ # Mamigloexclusive
 
 **A digital storefront for a Nigerian fashion accessories business**
 
